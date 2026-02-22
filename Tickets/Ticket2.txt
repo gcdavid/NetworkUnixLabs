@@ -1,0 +1,21 @@
+Ticket ID: 002
+Title: DNS Resolution Failure
+severity: Medium
+Status: Resolved
+
+User Report:
+Unable to access website by name.
+
+Diagnostics:
+- Verified external connectivity (8.8.8.8 reachable)
+- DNS resolution failed
+- Incorrect nameserver configured in /etc/resolv.conf
+
+Root cause:
+Invalid DNS server entry
+
+Resolution:
+Updated nameserver to 192.168.56.1
+Validated name resolution.
+
+Time to resolution: 8 minutes

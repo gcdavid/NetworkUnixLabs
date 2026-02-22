@@ -1,0 +1,18 @@
+Ticket3: Ubuntu cannot access internet
+
+Reported Issue:
+- User reports that internet is not working on Ubuntu VM.
+- Ping to 8.8.8.8 and google.com fails.
+- NIC is detected (eth0) and has LAN IP: 192.168.56.102.
+- Other VMs on the same LAN can ping each other but cannot reach the WAN.
+- Appears that network traffic is being blocked from LAN to WAN.
+
+Initial Troubleshooting:
+- Checked Ubuntu network configuration: IP and gateway are correct.
+- Verified pfSense LAN rules: Block All rule found.
+- Restarted NetworkManager on Ubuntu, ping still fails.
+- Checked DHCP lease: Ubuntu has valid lease.
+
+Action: 
+- Problem likely caused by LAN firewall block on pfSense.
+- Escalation: Issue sent to senior/network admin for review

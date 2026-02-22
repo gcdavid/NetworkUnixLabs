@@ -1,0 +1,24 @@
+Ticket ID: 1001
+Title: No Internet Connectivity
+Severity: High
+Status: Resolved
+
+User Reprot:
+Client unable to access internet.
+
+Diagnostics Performed:
+- Verified IP assignment: 192.168.56.102
+- Verified default gateway: 192.168.56.1
+- LAN connectivity successful
+- External pin failed
+
+Root Cause:
+Misconfigured firewall rule on pfSense LAN interface blocking outbound traffic.
+
+Resolution:
+Disabled block rule.
+Applied firewall changes.
+Validated external connectivity (8.8.8.8)
+
+Time to Resolution: 12 minutes
+
